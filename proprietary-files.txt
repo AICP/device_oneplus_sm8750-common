@@ -14,19 +14,6 @@ vendor/lib64/libadsprpc.so
 vendor/lib64/libloadalgo_stub.so
 
 # ADSP modules
-odm/lib/rfsa/adsp/aiboost/signed/libQnnHtpV79Skel.so
-odm/lib/rfsa/adsp/aiboost/signed/libaiboostubwc_skel.so
-odm/lib/rfsa/adsp/capi_v3_oprec.so
-odm/lib/rfsa/adsp/libCalculator_skel.so
-odm/lib/rfsa/adsp/libQnnHtpV79.so
-odm/lib/rfsa/adsp/libQnnHtpV79Skel.so
-odm/lib/rfsa/adsp/libQnnSaver.so
-odm/lib/rfsa/adsp/libSuperRawPost_skel.so
-odm/lib/rfsa/adsp/libarc_gk_pt_hvx_skel.so
-odm/lib/rfsa/adsp/libarc_htp_driver_skel.so
-odm/lib/rfsa/adsp/libhvxFaceBeautyPre_skel.so
-odm/lib/rfsa/adsp/libktveffect.so
-odm/lib/rfsa/adsp/nlc_bgth_v1_5.so
 vendor/lib/rfsa/adsp/chre_qsh_shim.so
 vendor/lib/rfsa/adsp/libadsp_jpege_skel.so
 vendor/lib/rfsa/adsp/libdsp_streamer_binning.so
@@ -212,15 +199,7 @@ vendor/etc/display/DPU1240.xml
 vendor/etc/display/DPU12__.xml
 vendor/etc/display/DPU9__.xml
 vendor/etc/display/advanced_sf_offsets.xml
-vendor/etc/display/camera_alignments.json
-vendor/etc/display/cpu_alignments.json
-vendor/etc/display/default_alignments.json
-vendor/etc/display/display_alignments.json
-vendor/etc/display/formats.json
-vendor/etc/display/graphics_alignments.json
 vendor/etc/display/pipe_config_DPU11__.xml
-vendor/etc/display/ubwc_alignments.json
-vendor/etc/display/video_alignments.json
 
 # Display features
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
@@ -302,30 +281,6 @@ vendor/lib64/libcv_common.so
 vendor/lib64/libeva.so
 vendor/lib64/libeva_util.so
 
-# EVA firmware
-vendor/firmware/evass.b00
-vendor/firmware/evass.b01
-vendor/firmware/evass.b02
-vendor/firmware/evass.b03
-vendor/firmware/evass.b04
-vendor/firmware/evass.b05
-vendor/firmware/evass.b06
-vendor/firmware/evass.b07
-vendor/firmware/evass.b08
-vendor/firmware/evass.b09
-vendor/firmware/evass.b10
-vendor/firmware/evass.b11
-vendor/firmware/evass.b12
-vendor/firmware/evass.b13
-vendor/firmware/evass.b14
-vendor/firmware/evass.b15
-vendor/firmware/evass.b16
-vendor/firmware/evass.b17
-vendor/firmware/evass.b18
-vendor/firmware/evass.b19
-vendor/firmware/evass.mbn
-vendor/firmware/evass.mdt
-
 # Face unlock
 odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service_uff
 odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc
@@ -365,15 +320,7 @@ vendor/lib64/libllvm-qcom.so
 vendor/lib64/libllvm-qgl.so
 vendor/lib64/libmapperutils.so
 
-# Graphics (Adreno firmware)
-vendor/firmware/gen70900_aqe.fw
-vendor/firmware/gen70900_sqe.fw
-vendor/firmware/gen70900_zap.mbn
-vendor/firmware/gen80000_aqe.fw
-vendor/firmware/gen80000_gmu.bin
-vendor/firmware/gen80000_sqe.fw
-vendor/firmware/gen80000_zap.mbn
-vendor/firmware/gmu_gen70900.bin
+# Graphics (GPU compute kernels)
 vendor/gpu/kbc/sequence_manifest.bin
 vendor/gpu/kbc/unified_kbcs_32.bin
 vendor/gpu/kbc/unified_kbcs_64.bin
@@ -445,7 +392,6 @@ vendor/lib64/libqtikeymint.so
 vendor/lib64/libspcom.so
 
 # Media
-odm/etc/camera/media_profiles.xml:odm/etc/media_profiles_V1_0.xml
 odm/lib64/libc2filterplugin.so
 odm/lib64/libdolbydecoderprocessor.so
 odm/lib64/libdolbyeglcore.so
@@ -464,13 +410,16 @@ vendor/etc/init/qconfig.rc
 vendor/etc/init/vendor.qti.media.c2@1.0-service.rc
 vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc
 vendor/etc/media_sun/video_system_specs.json
+vendor/etc/media_tuna_v0/video_system_specs.json
 vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy
 vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy
 vendor/etc/vintf/manifest/c2_manifest_vendor.xml
 vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml
 vendor/etc/media_codecs_performance_sun_vendor.xml:vendor/etc/media_codecs_performance_sun.xml;TRYSRCFIRST
+vendor/etc/media_codecs_performance_tuna_v0.xml
 vendor/etc/media_codecs_sun_vendor.xml:vendor/etc/media_codecs_sun.xml;TRYSRCFIRST
+vendor/etc/media_codecs_tuna_v0.xml
 vendor/lib64/libAlacSwDec.so
 vendor/lib64/libApeSwDec.so
 vendor/lib64/libEvrcSwCodec.so
@@ -510,35 +459,6 @@ odm/etc/init/init.oppo.reserve.rc
 
 # Native public libraries
 vendor/etc/public.libraries.txt
-
-# Neural networks
-odm/lib64/aiboost/libQnnHtp.so;MODULE_SUFFIX=.aiboost
-odm/lib64/aiboost/libQnnHtpV79Stub.so;MODULE_SUFFIX=.aiboost
-odm/lib64/aiboost/libQnnSystem.so;MODULE_SUFFIX=.aiboost
-odm/lib64/aiframe/cdsp/signed/libQnnHtpV79Skel.so;MODULE_SUFFIX=.aiframe_signed
-odm/lib64/aiframe/cdsp/unsigned/libQnnHtpV79Skel.so;MODULE_SUFFIX=.aiframe_unsigned
-odm/lib64/aiframe/libQnnHtp.so;MODULE_SUFFIX=.aiframe
-odm/lib64/aiframe/libQnnHtpPrepare.so;MODULE_SUFFIX=.aiframe
-odm/lib64/aiframe/libQnnHtpV79Stub.so;MODULE_SUFFIX=.aiframe
-odm/lib64/aiframe/libQnnSystem.so;MODULE_SUFFIX=.aiframe
-odm/lib64/aiframe/libaiboost_qnn_external_delegate.so;FIX_SONAME
-odm/lib64/aiframe/libqcom_llm.so
-odm/lib64/aiframe/libtransformer_lite.so
-odm/lib64/libQnnCpu.so
-odm/lib64/libQnnGpu.so
-odm/lib64/libQnnHtp.so
-odm/lib64/libQnnHtpPrepare.so
-odm/lib64/libQnnHtpV79CalculatorStub.so
-odm/lib64/libQnnHtpV79Stub.so
-odm/lib64/libQnnSaver.so
-odm/lib64/libQnnSystem.so
-odm/lib64/libaiboost.so
-odm/lib64/libaiboost_llm.so
-odm/lib64/libaiboost_qnn_external_delegate_te.so;FIX_SONAME
-odm/lib64/libaiboost_qnn_sr.so
-odm/lib64/libaiboost_sr.so
-odm/lib64/libaiboost_te.so;FIX_SONAME
-odm/lib64/libaiboost_ubwc.so
 
 # OPLUS Charger
 odm/bin/hw/gauged
@@ -899,12 +819,6 @@ vendor/lib64/vendor.qti.hardware.vpp-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.vpp@1.1.so
 vendor/lib64/vendor.qti.hardware.vpp@1.2.so
 vendor/lib64/vendor.qti.hardware.vpp@1.3.so
-
-# VPU firmware
-vendor/firmware/vpu33_4v.mbn
-vendor/firmware/vpu33_4v_unsigned.mbn
-vendor/firmware/vpu35_4v.mbn
-vendor/firmware/vpu35_4v_unsigned.mbn
 
 # Widevine DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex
